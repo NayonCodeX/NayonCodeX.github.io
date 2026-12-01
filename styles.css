@@ -99,6 +99,10 @@ h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1.08;font-weight:700;letter-spac
 .tagline{max-width:620px;margin:18px auto 0;font-size:clamp(1rem,2.4vw,1.2rem);color:var(--muted)}
 .tagline strong{color:var(--text)}
 .cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.hero-socials{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.hero-socials a{font-family:var(--mono);font-size:.85rem;color:var(--green);text-decoration:none;border:1px solid var(--line-strong);border-radius:4px;padding:7px 14px;background:rgba(0,255,65,.04)}
+.hero-socials a:hover{background:rgba(0,255,65,.14);box-shadow:0 0 16px rgba(0,255,65,.3)}
+.hero-socials a::before{content:"> ";color:var(--cyan)}
 .btn{
   display:inline-block;padding:13px 26px;border-radius:4px;text-decoration:none;
   font-weight:700;font-size:1rem;font-family:var(--mono);
