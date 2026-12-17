@@ -40,13 +40,23 @@ Unzip it and open `index.html` — no install, no build step, no account needed.
 | Command Center | Cyber-hacker hub — real interactive terminal & command list | [🌐 Live](https://command-center-nayoncodex.vercel.app/) | [⬇️ ZIP](https://github.com/NayonCodeX/command-center/archive/refs/heads/main.zip) |
 | TradePulse | Quotex research tool — CALL/PUT signals, expiry & OTC pairs | [🌐 Live](https://tradepulse-nayoncodex.vercel.app/) | [⬇️ ZIP](https://github.com/NayonCodeX/tradepulse/archive/refs/heads/main.zip) |
 | GeoPulse | Live GPS tracker — map, routes, geofence, offline-first, GPX export | [🌐 Live](https://geopulse-nayoncodex.vercel.app/) | [⬇️ ZIP](https://github.com/NayonCodeX/geopulse/archive/refs/heads/main.zip) |
+| LinkShield | Suspicious-link checker — phishing & fake-brand detection, Bangla risk guide | [🌐 Live](https://nayoncodex.github.io/linkshield/) | [⬇️ ZIP](https://github.com/NayonCodeX/linkshield/archive/refs/heads/main.zip) |
+| FingerprintLab | See what websites learn from your browser — fingerprint & privacy tips | [🌐 Live](https://nayoncodex.github.io/fingerprintlab/) | [⬇️ ZIP](https://github.com/NayonCodeX/fingerprintlab/archive/refs/heads/main.zip) |
+| TrafficLens | Website traffic & SEO analyzer — speed, HTTPS, headers, domain/SSL | [🌐 Live](https://nayoncodex.github.io/trafficlens/) | [⬇️ ZIP](https://github.com/NayonCodeX/trafficlens/archive/refs/heads/main.zip) |
+| TIME-X | Colourful clock — world time, stopwatch, timer, alarm tones | [🌐 Live](https://nayoncodex.github.io/timex-clock/) | [⬇️ ZIP](https://github.com/NayonCodeX/timex-clock/archive/refs/heads/main.zip) |
+| PassForge | Strong password generator with strength meter, 100% local | [🌐 Live](https://nayoncodex.github.io/passforge/) | [⬇️ ZIP](https://github.com/NayonCodeX/passforge/archive/refs/heads/main.zip) |
+| FocusFlow | Focus timer & task flow tool | [🌐 Live](https://nayoncodex.github.io/focusflow/) | [⬇️ ZIP](https://github.com/NayonCodeX/focusflow/archive/refs/heads/main.zip) |
+| JomiCalc | Bangladesh land calculator — decimal, katha, bigha | [🌐 Live](https://nayoncodex.github.io/jomicalc/) | [⬇️ ZIP](https://github.com/NayonCodeX/jomicalc/archive/refs/heads/main.zip) |
+| TakaCalc | Taka calculator — EMI, savings, zakat, currency, percentage | [🌐 Live](https://nayoncodex.github.io/takacalc/) | [⬇️ ZIP](https://github.com/NayonCodeX/takacalc/archive/refs/heads/main.zip) |
+| HashCheck | File hash verifier — MD5/SHA-1/SHA-256, nothing uploaded | [🌐 Live](https://nayoncodex.github.io/hashcheck/) | [⬇️ ZIP](https://github.com/NayonCodeX/hashcheck/archive/refs/heads/main.zip) |
+| JelaAdda | Anonymous district chat — matched by your Bangladesh district (64 districts), no signup | [🌐 Live](https://nayoncodex.github.io/jelaadda/) | [⬇️ ZIP](https://github.com/NayonCodeX/jelaadda/archive/refs/heads/main.zip) |
 
 ---
 
 ## ✨ Features
 
 - **Cyber-hacker theme** — near-black background, neon green/cyan glow, glitch headline
-- **15 projects, 11 live apps** — every card links to the live app, the repo and the ZIP download
+- **25 projects, 21 live apps** — every card links to the live app, the repo and the ZIP download
 - **Installable PWA** — add it to your phone's home screen; works offline via a service worker
 - **Mobile-first** — clean layout at phone width, no horizontal scrolling
 - **SEO ready** — meta tags, Open Graph, sitemap and structured data, so searching "Nayon Ahamed" finds it
