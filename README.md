@@ -50,13 +50,16 @@ Unzip it and open `index.html` — no install, no build step, no account needed.
 | TakaCalc | Taka calculator — EMI, savings, zakat, currency, percentage | [🌐 Live](https://nayoncodex.github.io/takacalc/) | [⬇️ ZIP](https://github.com/NayonCodeX/takacalc/archive/refs/heads/main.zip) |
 | HashCheck | File hash verifier — MD5/SHA-1/SHA-256, nothing uploaded | [🌐 Live](https://nayoncodex.github.io/hashcheck/) | [⬇️ ZIP](https://github.com/NayonCodeX/hashcheck/archive/refs/heads/main.zip) |
 | JelaAdda | Anonymous district chat — matched by your Bangladesh district (64 districts), no signup | [🌐 Live](https://nayoncodex.github.io/jelaadda/) | [⬇️ ZIP](https://github.com/NayonCodeX/jelaadda/archive/refs/heads/main.zip) |
+| HeaderGuard | Website security-headers checker — see the gaps and how to fix them | [🌐 Live](https://nayoncodex.github.io/headerguard/) | [⬇️ ZIP](https://github.com/NayonCodeX/headerguard/archive/refs/heads/main.zip) |
+| CookieScope | Browser cookies & tracking explainer | [🌐 Live](https://nayoncodex.github.io/cookiescope/) | [⬇️ ZIP](https://github.com/NayonCodeX/cookiescope/archive/refs/heads/main.zip) |
+| QRShield | QR-code link safety checker — verify before opening | [🌐 Live](https://nayoncodex.github.io/qrshield/) | [⬇️ ZIP](https://github.com/NayonCodeX/qrshield/archive/refs/heads/main.zip) |
 
 ---
 
 ## ✨ Features
 
 - **Cyber-hacker theme** — near-black background, neon green/cyan glow, glitch headline
-- **25 projects, 21 live apps** — every card links to the live app, the repo and the ZIP download
+- **28 projects, 24 live apps** — every card links to the live app, the repo and the ZIP download
 - **Installable PWA** — add it to your phone's home screen; works offline via a service worker
 - **Mobile-first** — clean layout at phone width, no horizontal scrolling
 - **SEO ready** — meta tags, Open Graph, sitemap and structured data, so searching "Nayon Ahamed" finds it
